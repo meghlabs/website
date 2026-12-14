@@ -1,0 +1,9 @@
+MeghLabs - Zig
+std.debug.print("Hello MeghLabs", .{});
+std.debug.print("Hello MeghLabs", .{});
+std.debug.print("Hello MeghLabs", .{});
+std.debug.print("Hello MeghLabs", .{});
+std.debug.print("Hello MeghLabs", .{});
+std.debug.print("Hello MeghLabs", .{});
+std.debug.print("Hello MeghLabs", .{});
+std.debug.print("Hello MeghLabs", .{});

@@ -1,0 +1,10 @@
+MeghLabs - Visual Basic
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
+Console.WriteLine("Hello MeghLabs")
