@@ -1,0 +1,13 @@
+MeghLabs - COBOL
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".
+DISPLAY "Hello MeghLabs".

@@ -1,0 +1,13 @@
+MeghLabs - CMake
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")
+message("Hello MeghLabs")

@@ -1,0 +1,12 @@
+MeghLabs - PureScript
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"
+main = log "Hello MeghLabs"

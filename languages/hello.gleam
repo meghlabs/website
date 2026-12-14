@@ -1,0 +1,12 @@
+MeghLabs - Gleam
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")
+io.println("Hello MeghLabs")

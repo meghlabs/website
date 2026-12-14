@@ -1,0 +1,13 @@
+MeghLabs - Scala
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")
+println("Hello MeghLabs")

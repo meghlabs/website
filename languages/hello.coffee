@@ -1,0 +1,12 @@
+MeghLabs - CoffeeScript
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"
+console.log "Hello MeghLabs"

@@ -1,0 +1,11 @@
+MeghLabs - Haskell
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"
+main = putStrLn "Hello MeghLabs"

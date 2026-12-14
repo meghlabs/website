@@ -1,0 +1,12 @@
+MeghLabs - Awk
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
+BEGIN{print "Hello MeghLabs"}
