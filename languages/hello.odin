@@ -1,0 +1,12 @@
+MeghLabs - Odin
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")
+fmt.println("Hello MeghLabs")

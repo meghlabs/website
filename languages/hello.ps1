@@ -1,0 +1,12 @@
+MeghLabs - PowerShell
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
+Write-Host "Hello MeghLabs"
